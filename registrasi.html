@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />   
+</head>
+<body>
+    <div class="wrapper" data-aos="fade-up" data-aos-duration="1000">
+        <form action="login.html" method="post" > <h2 id="loncat2">Register</h2>
+            
+            <div class="input-box">
+                <span class="icon"><ion-icon name="person"></ion-icon></span>
+                <input type="text" placeholder="Username" required>
+            </div>
+            
+            <div class="input-box">
+                <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password" placeholder="Password" required>
+            </div>
+            
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password" placeholder="Konfirmasi Password" required>
+            </div>
+            
+            <div class="terms-checkbox">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">Saya setuju dengan <a href="index.html">Syarat & Ketentuan</a></label>
+            </div>
+
+          <button type="submit">Register</button> <div class="register-link">
+                <p> Do you have account? <a href="login.html">Login</a></p>
+            </div>
+        </form>
+    </div>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+</body>
+</html>
